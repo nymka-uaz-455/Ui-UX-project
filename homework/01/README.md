@@ -22,7 +22,7 @@ The initial concept focuses on reducing difficulties with study planning and hel
 
 ## Deliverables
 
-- **FigJam Board:** Homework 1 – Problem Definition
+- **FigJam Board:** https://www.figma.com/board/sCAGR4dWBd65skIM9gEwf1/Untitled?node-id=0-1&t=jswj1dRbjiAd2fIr-1
 
 ## Next Steps
 
