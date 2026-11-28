@@ -1,4 +1,4 @@
-# FocusStudy – Homework 1: Problem Definition and Initial Concept
+# FocusStudy – Homework 1 and 2: Problem Definition and Initial Concept
 
 ## What Did I Complete This Week?
 
