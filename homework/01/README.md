@@ -22,7 +22,7 @@ The initial concept focuses on reducing difficulties with study planning and hel
 
 ## Deliverables
 
-- **FigJam Board:** https://www.figma.com/board/sCAGR4dWBd65skIM9gEwf1/Untitled?node-id=0-1&t=jswj1dRbjiAd2fIr-1
+- **FigJam Board:**https://www.figma.com/board/sCAGR4dWBd65skIM9gEwf1/UX-UI-Semester-Project?node-id=28-2538&t=uWDmnQ28xHOZ4ppF-1
 
 ## Next Steps
 
